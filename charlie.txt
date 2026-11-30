@@ -1,5 +1,5 @@
 charlie line 1 (b1) (b2)
-charlie line 2
+charlie line 2 (b3)
 charlie line 3
 charlie line 4
 charlie line 5
