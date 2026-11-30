@@ -1,4 +1,4 @@
-echo line 1 (d1)
+echo line 1 (d1) (d2)
 echo line 2
 echo line 3
 echo line 4
