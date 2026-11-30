@@ -1,4 +1,4 @@
-delta line 1 (c1)
+delta line 1 (c1) (c2)
 delta line 2
 delta line 3
 delta line 4
