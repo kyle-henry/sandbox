@@ -1,6 +1,6 @@
 delta line 1 (c1) (c2)
 delta line 2
 delta line 3
-delta line 4
+delta line 4 (c3)
 delta line 5
 delta line 6
